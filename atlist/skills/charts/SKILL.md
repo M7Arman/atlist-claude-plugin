@@ -6,7 +6,7 @@ description: Draw Atlist data as charts or diagrams, such as creators by size an
 # Atlist charts
 
 Turn numbers that Atlist's tools returned in this conversation into one clear page. The page is
-`assets/chart-kit.html`: a self-contained HTML file with no libraries and no network, light and
+the HTML document in `chart-kit.md`: self-contained, with no libraries and no network, light and
 dark, with tooltips and a table view. You fill in its data block and nothing else.
 
 ## Rules that are never bent
@@ -38,7 +38,8 @@ dark, with tooltips and a table view. You fill in its data block and nothing els
 
    One question, one chart. Two or three charts on a page is plenty; never a second y-axis.
 
-2. Copy `assets/chart-kit.html` (read it from this skill's folder) and replace **only** the JSON
+2. Copy the HTML document from the code block in `chart-kit.md` (read it from this skill's
+   folder) and replace **only** the JSON
    inside `<script type="application/json" id="atlist-data">`.
 
 3. Deliver it the way this app shows pages: an HTML artifact in Claude, or an `.html` file in

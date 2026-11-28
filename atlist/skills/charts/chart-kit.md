@@ -1,3 +1,15 @@
+# Atlist chart kit
+
+The page every Atlist chart is drawn on. It is plain HTML, CSS and JavaScript with no libraries,
+no network requests and no outside fonts or images: scatter, bar, funnel, stack, tiles and a
+table, in light and dark, with tooltips and a table view.
+
+To use it, copy the whole HTML document in the code block below, replace only the JSON inside
+`<script type="application/json" id="atlist-data">` with the chart's data (see `SKILL.md`), and
+deliver the result as an HTML artifact in Claude or an `.html` file in Claude Code and Cowork.
+Change nothing else.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -368,3 +380,4 @@ footer { color: var(--ink-muted); font-size: 12px; }
 </script>
 </body>
 </html>
+```

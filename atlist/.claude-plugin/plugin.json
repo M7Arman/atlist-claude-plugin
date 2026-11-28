@@ -1,7 +1,7 @@
 {
   "name": "atlist",
   "displayName": "Atlist",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find, compare and shortlist Armenian Instagram creators with Atlist's data, check a campaign list for brand conflicts, draft outreach, and see the numbers as charts.",
   "author": {
     "name": "Atlist",
@@ -9,6 +9,7 @@
     "url": "https://atlist.am"
   },
   "homepage": "https://atlist.am",
+  "privacyPolicyUrl": "https://www.atlist.am/privacy",
   "repository": "https://github.com/M7Arman/atlist-claude-plugin",
   "license": "MIT",
   "keywords": [

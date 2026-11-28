@@ -35,9 +35,9 @@ You need an Atlist account. A trial shows up to 10 creators per search, a paid p
 The plugin has no code of its own to run: no hooks, scripts or packages. Its one connection is
 the Atlist connector at `https://www.atlist.am/api/app/mcp`, signed in with OAuth on first use.
 Through it Claude sends your search briefs and list changes to Atlist and reads creators' public
-profile data back. Every list change asks for your approval first. Charts are drawn from
+profile data back. Claude asks for your approval before each list change. Charts are drawn from
 Atlist's answers in your conversation, in a page with no outside scripts, fonts or images.
-Nothing is sent anywhere else.
+Nothing is sent anywhere else. Atlist's privacy policy: https://www.atlist.am/privacy
 
 ## Support
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atlist": {
+      "type": "http",
+      "url": "https://www.atlist.am/api/app/mcp"
+    }
+  }
+}

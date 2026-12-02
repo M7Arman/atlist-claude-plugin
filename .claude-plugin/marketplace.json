@@ -1,10 +1,15 @@
 {
   "name": "atlist",
-  "owner": { "name": "Atlist", "email": "hello@atlist.am" },
-  "metadata": { "description": "Atlist's plugins for Claude." },
+  "owner": {
+    "name": "Atlist",
+    "email": "hello@atlist.am"
+  },
+  "metadata": {
+    "description": "Atlist's plugins for Claude."
+  },
   "plugins": [
     {
-      "name": "atlist",
+      "name": "atlist-am",
       "source": "./atlist",
       "description": "Find, compare and shortlist Armenian Instagram creators with Atlist's data, check a campaign list for brand conflicts, draft outreach, and see the numbers as charts.",
       "category": "marketing"

@@ -21,11 +21,11 @@ Claude uses it, and sees only their own workspace.
 
 ## Install
 
-- **Claude (desktop or web) and Cowork:** add Atlist from the plugin directory under
+- **Claude (desktop or web) and Cowork:** add Atlist.am from the plugin directory under
   Customize → Plugins, or add only the connector under Settings → Connectors with the address
   above.
 - **Claude Code:** `/plugin marketplace add M7Arman/atlist-claude-plugin`, then
-  `/plugin install atlist@atlist`.
+  `/plugin install atlist-am@atlist`.
 
 You need an Atlist account. A trial shows up to 10 creators per search, a paid plan up to 25.
 

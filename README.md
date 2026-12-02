@@ -10,12 +10,12 @@ the plugin connects to.
 
 ## Install
 
-- **Claude (desktop or web) and Cowork:** Customize → Plugins, then add Atlist.
+- **Claude (desktop or web) and Cowork:** Customize → Plugins, then add Atlist.am.
 - **Claude Code:**
 
   ```
   /plugin marketplace add M7Arman/atlist-claude-plugin
-  /plugin install atlist@atlist
+  /plugin install atlist-am@atlist
   ```
 
 You sign in with your Atlist account the first time Claude uses it.

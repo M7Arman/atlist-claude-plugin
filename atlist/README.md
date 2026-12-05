@@ -21,9 +21,10 @@ Claude uses it, and sees only their own workspace.
 
 ## Install
 
-- **Claude (desktop or web) and Cowork:** add Atlist.am from the plugin directory under
-  Customize → Plugins, or add only the connector under Settings → Connectors with the address
-  above.
+- **Claude (desktop or web) and Cowork:** download `atlist.zip` from the
+  [latest release](https://github.com/M7Arman/atlist-claude-plugin/releases/latest) and upload
+  it under Customize → Plugins. Or add only the connector under Settings → Connectors with the
+  address above (the data without the skills).
 - **Claude Code:** `/plugin marketplace add M7Arman/atlist-claude-plugin`, then
   `/plugin install atlist-am@atlist`.
 

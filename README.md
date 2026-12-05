@@ -10,7 +10,9 @@ the plugin connects to.
 
 ## Install
 
-- **Claude (desktop or web) and Cowork:** Customize → Plugins, then add Atlist.am.
+- **Claude (desktop or web) and Cowork:** download `atlist.zip` from the
+  [latest release](https://github.com/M7Arman/atlist-claude-plugin/releases/latest), then
+  upload it under Customize → Plugins.
 - **Claude Code:**
 
   ```
@@ -18,7 +20,8 @@ the plugin connects to.
   /plugin install atlist-am@atlist
   ```
 
-You sign in with your Atlist account the first time Claude uses it.
+You sign in with your Atlist account the first time Claude uses it. To update in Claude Code,
+run `/plugin marketplace update atlist`; in Claude, upload the newest release's zip again.
 
 ## Support
 
